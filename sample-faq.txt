@@ -1,0 +1,38 @@
+Product Return Policy
+
+We accept returns within 30 days of purchase. Items must be in original 
+condition with tags attached. To initiate a return, visit our returns 
+portal at returns.company.com and enter your order number. Refunds are 
+processed within 5-7 business days after we receive the item.
+
+Shipping Information
+
+Standard shipping takes 3-5 business days and costs $5.99. Express shipping 
+is available for $12.99 and delivers in 1-2 business days. Free shipping 
+on orders over $50. We ship Monday through Friday, orders placed after 
+2pm EST will be processed the next business day.
+
+Customer Support Hours
+
+Our support team is available Monday through Friday, 9 AM to 6 PM EST.
+You can reach us by phone at 1-800-555-HELP, email at support@company.com,
+or through live chat on our website during business hours.
+
+Password Reset Instructions
+
+To reset your password, go to our login page and click "Forgot Password".
+Enter your email address and we'll send you a secure reset link within 
+5 minutes. The reset link expires after 24 hours for security purposes.
+If you don't receive the email, check your spam folder.
+
+Account Security
+
+We recommend using a strong password with at least 12 characters including
+uppercase, lowercase, numbers, and special characters. Enable two-factor
+authentication for additional security. Never share your password with anyone.
+
+Payment Methods
+
+We accept Visa, Mastercard, American Express, Discover, PayPal, and Apple Pay.
+All transactions are encrypted using industry-standard SSL technology.
+We do not store your complete credit card information on our servers.

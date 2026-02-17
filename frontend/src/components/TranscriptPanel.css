@@ -1,0 +1,108 @@
+.transcript-panel {
+  min-height: 300px;
+  max-height: 400px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.empty-state {
+  text-align: center;
+  color: #666;
+  padding: 40px 20px;
+}
+
+.empty-state p {
+  margin: 8px 0;
+}
+
+.empty-state .hint {
+  font-size: 12px;
+  color: #555;
+}
+
+.transcript-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.transcript-entry {
+  background: #0f0f1e;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 12px;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.transcript-entry.user {
+  border-left: 3px solid #48bb78;
+}
+
+.transcript-entry.agent {
+  border-left: 3px solid #4a9eff;
+}
+
+.transcript-entry.partial {
+  opacity: 0.7;
+}
+
+.transcript-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.speaker {
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.transcript-entry.user .speaker {
+  color: #48bb78;
+}
+
+.transcript-entry.agent .speaker {
+  color: #4a9eff;
+}
+
+.timestamp {
+  font-size: 11px;
+  color: #666;
+}
+
+.transcript-text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.partial-indicator {
+  color: #4a9eff;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%,
+  50%,
+  100% {
+    opacity: 1;
+  }
+  25%,
+  75% {
+    opacity: 0.3;
+  }
+}

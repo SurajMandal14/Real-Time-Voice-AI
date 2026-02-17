@@ -1,0 +1,50 @@
+.prompt-editor {
+  min-height: 250px;
+}
+
+.prompt-display {
+  background: #0f0f1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  white-space: pre-wrap;
+  font-size: 13px;
+  line-height: 1.6;
+  max-height: 300px;
+  overflow-y: auto;
+  color: #ccc;
+}
+
+.prompt-textarea {
+  width: 100%;
+  min-height: 200px;
+  margin-bottom: 12px;
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-primary {
+  background: #4a9eff;
+  color: white;
+  flex: 1;
+}
+
+.btn-success {
+  background: #48bb78;
+  color: white;
+  flex: 1;
+}
+
+.btn-secondary {
+  background: #666;
+  color: white;
+  flex: 1;
+}

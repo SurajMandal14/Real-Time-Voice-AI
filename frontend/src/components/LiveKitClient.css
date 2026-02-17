@@ -1,0 +1,138 @@
+.livekit-client {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.connection-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #aaa;
+}
+
+.input-group input {
+  width: 100%;
+}
+
+.btn-connect {
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+  color: white;
+  padding: 14px;
+  font-size: 16px;
+}
+
+.btn-disconnect {
+  background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+  color: white;
+  padding: 14px;
+  font-size: 16px;
+}
+
+.status-bar {
+  background: #0f0f1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.status-indicator {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.status-indicator.connected {
+  color: #48bb78;
+}
+
+.status-indicator.disconnected {
+  color: #666;
+}
+
+.status-text {
+  font-size: 13px;
+  color: #aaa;
+  font-style: italic;
+}
+
+.call-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-call-start {
+  flex: 2;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 18px;
+  font-size: 16px;
+  font-weight: 700;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(102, 126, 234, 0);
+  }
+}
+
+.btn-call-stop {
+  flex: 2;
+  background: linear-gradient(135deg, #f56565 0%, #e53e3e 100%);
+  color: white;
+  padding: 18px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.btn-mute {
+  flex: 1;
+  background: #333;
+  color: white;
+  padding: 18px;
+}
+
+.btn-mute.muted {
+  background: #f56565;
+}
+
+.info-section {
+  background: rgba(74, 158, 255, 0.1);
+  border: 1px solid rgba(74, 158, 255, 0.3);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.info-section h3 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #4a9eff;
+}
+
+.info-section ol {
+  margin: 0;
+  padding-left: 20px;
+  color: #aaa;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.info-section li {
+  margin-bottom: 6px;
+}
